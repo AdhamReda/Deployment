@@ -22,8 +22,6 @@ uvicorn api:app --reload      # terminal 1: API → http://127.0.0.1:8000/docs
 streamlit run app.py          # terminal 2: UI
 ```
 
-## What I Learned
-- FastAPI routes and decorators
-- Connecting a Streamlit frontend to an API
+
 
 > Data is stored in memory, so it resets when the server restarts.
